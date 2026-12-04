@@ -2,6 +2,8 @@
 
 A read-only treasury stress test for Solana teams that budget in USD but hold liquid SOL. Instead of treating a 30-day price chart as a forecast, replay the worst observed ~24-hour move on today's balance and see the result in months of runway. The starter portfolio is a scenario, not a real treasury.
 
+[Open the live app](https://maverlix777.github.io/sol-drawdown-desk/) · [Watch the 52-second walkthrough (MP4)](https://github.com/Maverlix777/sol-drawdown-desk/releases/download/v0.1.0/drawdown-desk-demo.mp4)
+
 ## Run locally
 
 ```sh
